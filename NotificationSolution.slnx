@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="NotificationApp2.Tests/NotificationApp2.Tests.csproj" Id="9d53147c-f7dd-4cbe-bbdd-3b2a4700ac5f" />
+  <Project Path="NotificationApp2/NotificationApp2.csproj" Id="f12dbe74-881f-4b44-8aae-7bba0c0d6c7e" />
+</Solution>
